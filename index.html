@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Crop Advisor 🌾</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Smart Crop Advisor</h1>
+    <p class="tagline">Get real-time crop suggestions using your live location & weather data</p>
+
+    <div id="weather-result" class="card">
+      <p>📡 Waiting for location permission...</p>
+    </div>
+
+    <div class="gps-section">
+      <button onclick="testGPSAccuracy()" class="gps-btn">🔍 Check GPS Accuracy</button>
+      <div id="gps-test" class="gps-card"></div>
+    </div>
+
+    <footer>
+      <p>Developed by <strong>Team🌿</strong></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
